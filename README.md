@@ -1,2 +1,2 @@
-Software & Game Developer <br />
+Software Developer <br />
 Computer Science @ Romanian-American University <br />
