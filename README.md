@@ -1,2 +1,1 @@
-Software Developer <br />
-Computer Science @ Romanian-American University <br />
+CS Student @ Romanian-American University <br />
